@@ -1,14 +1,14 @@
 # AI Chat 与大数据 Data Agent 产业简报
 
-更新：2026-12-18 01:10Z
+更新：2026-12-18 02:10Z
 
-本小时增量：相对 00:08Z。周四 8:10 PM EST。现金已收。盘后已结束。At close 实况仍 4:00:01/4:00:00 PM EST。周四收盘仍 ANT 137.50 / NVDA 137.77，非二次收盘。隔夜实况 8:10:17/8:10:11 PM EST，非二次收盘。前收仍 131.40/123.28（周三）。量仍 134632305 / 382040245。市值仍 1.838T / 3.306T。隔夜末笔 138.36/135.04。开盘仍 134.45/130.41。RSS 戳 00:32:13Z（增）12/17 独立仍 2。Codex 0.179.0 仍正式且 Latest。0.178.0 非 Latest。0.180.0-alpha.3 仍 Pre-release。帮助页 12/17 独立仍 0。列表 LM 仍 00:05:07Z，12/17 独立仍 7。12 月页 last-modified 仍 22:49:00Z，12/17 标题仍 11。爱分析仍 5512×7。Anthropic 仍 Conjectures。客户故事仍 HAS Telekom/Brex/PerfectTed。
+本小时增量：相对 01:10Z。周四 9:10 PM EST。现金已收。盘后已结束。At close 实况仍 4:00:01/4:00:00 PM EST。周四收盘仍 ANT 137.50 / NVDA 137.77，非二次收盘。隔夜实况 9:12:01/9:12:27 PM EST，非二次收盘。前收仍 131.40/123.28（周三）。量仍 134632305 / 382040245。市值仍 1.838T / 3.306T。隔夜末笔仍 138.36/135.04。开盘仍 134.45/130.41。RSS 戳 01:28:59Z（增）12/17 独立仍 2。Codex 0.179.0 仍正式且 Latest。0.180.0-alpha.4 仅 tag、未发布。帮助页 12/17 独立仍 0。列表 LM 01:42:30Z（增）无第八独立标题，12/17 独立仍 7。12 月页 last-modified 仍 22:49:00Z，12/17 标题仍 11。爱分析仍 5512×7。Anthropic 仍 Conjectures。客户故事仍 HAS Telekom/Brex/PerfectTed。
 
 ## 一、对话式 AI
 
 市场：Similarweb 10 月 ChatGPT 55.7%、Gemini 24.2%、Claude 11.5%。爱分析：豆包工作月活 5512 万；千问办公前三。
 
-产品：帮助页 12/17 Sheets 未再列出，非新产品。RSS 12/17 独立仍 2：Global post-election report（滞后）；PerfectTed 仍持。12/16 独立仍 2：Telekom；Brex×Daybreak。12/15 独立仍 4。12/14 7。12/11 仍 2：GPT-6.3 Astra；Mozilla×GPT-6 Cyber。帮助页 12/15 Email your dot、Updated voices 仍持。12/14 Chat and Work/Skydive 仍持。Codex 0.179.0 仍正式且 Latest。0.178.0 仍已发布、非 Latest。0.179.0-alpha.5.2 仍 Pre-release、非 Latest。0.180.0-alpha.3 仍已发布、非 Latest。Anthropic 头条仍 Conjectures。ipo 404。新闻室无 12 月公告。
+产品：帮助页 12/17 Sheets 未再列出，非新产品。RSS 12/17 独立仍 2：Global post-election report（滞后）；PerfectTed 仍持。12/16 独立仍 2：Telekom；Brex×Daybreak。12/15 独立仍 4。12/14 7。12/11 仍 2：GPT-6.3 Astra；Mozilla×GPT-6 Cyber。帮助页 12/15 Email your dot、Updated voices 仍持。12/14 Chat and Work/Skydive 仍持。Codex 0.179.0 仍正式且 Latest。0.178.0 仍已发布、非 Latest。0.179.0-alpha.5.2 仍 Pre-release、非 Latest。0.180.0-alpha.3 仍已发布、非 Latest。0.180.0-alpha.4 仅 tag、未发布。Anthropic 头条仍 Conjectures。ipo 404。新闻室无 12 月公告。
 
 ## 二、数据智能体
 
