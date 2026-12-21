@@ -1,0 +1,25 @@
+# AI Chat 与大数据 Data Agent 产业简报
+
+更新：2026-12-21 15:12Z
+
+本小时增量：相对 14:12Z。周一 10:10 AM EST。现金已开（14:30Z）。Market Open vis 现 True（活钟）。盘后/隔夜/盘前 vis 现 False。开盘 number-flow 139.55/141.95 不是收盘。query1/query2 仍 200 不是新收。1m n 现 372（上小时 310）不是新收。前收现 155.07/141.22 是周五改挂。开盘现周一 150.63/145.01 不是收盘。RSS 戳 14:44:29Z（动无新题）12/21 独立仍 3：Voyager、GPT-Ada、游戏开发（列表仍缺）。12/18 独立仍 7。帮助 Updated 3 days ago（老化）：12/18 独立仍 2。列表 LM 仍 03:45:34Z；12/18 仍 1 Lakebase；12/17 仍 9；12/16 Unity Ontology 仍滚出。12月页 last-modified 仍 22:49:14Z；12/18 独立仍 7。Codex 0.179.0 仍 Latest。alpha.16 仍 Pre-release。alpha.17 仍未发布。0.180 仍 17。featured 仍 Conjectures；Dec 21 chrome 是滚日。
+
+## 一、对话式 AI
+
+市场：Similarweb 10 月 ChatGPT 55.7%、Gemini 24.2%、Claude 11.5%。爱分析：豆包工作月活 5512 万。
+
+产品：RSS 12/21 独立仍 3：Voyager、GPT-Ada、游戏开发（列表仍缺）。12/18 独立仍 7：Staying in the loop、Intelligent UI、GPT-Live-1.2、Market beyond your means、Etched（列表仍缺）、Qodo（列表仍缺）、Abundance（列表仍缺）。12/17 独立仍 2：Global post-election、PerfectTed（列表仍缺）。帮助 12/18 独立仍 2：Live 1.2 Voice、Intel Macs 2027-01-15 停更；12/17 独立仍 2：Apple Watch、Reminders。Codex 0.179.0 仍 Latest。alpha.3/4/5/7/8/12/13/14/15/16 仍 Pre-release。alpha.6/9/10/11/17 仍未发布。0.180 仍 17。ipo 404。featured 仍 Claude Conjectures；Dec 21 chrome 是滚日。
+
+## 二、数据智能体
+
+赛迪顾问：中国 Data Agent 2025 年 16.8 亿元，2026 上半年 18.3 亿元，全年预计 40.2 亿元；分析智能体占 35%、治理 24%。
+
+湖仓争控制面。列表 12/18 独立仍 1：Lakebase 自用可靠性。12/17 独立仍 9。12/16 独立仍 0：Unity Ontology 仍滚出。12 月页 Last updated 仍 Dec 18；last-modified 仍 22:49:14Z。12/18 标题仍 7。12/17 仍 14。12/16 仍 9（不含 chrome）。
+
+## 三、治理与判断
+
+1. 支付/短信/邮件/电话/CRM 写回做成「先确认再执行」；湖仓数据不出域、代码封装、审计共享。MCP、Skydive、Watch 点与 Reminders 同样先确认。GPT-Live 摄像头与 Live 1.2 屏幕共享须用户打开。Intel Macs 停更、Qodo 与 Abundance 客户故事不改写回。
+2. 数据 Agent 胜负手是 Ontology + Skills + 权限 + 审计。Genie One 仪表盘/实时工件仍按预览；MCP Apps 按权限边界。Lakebase 自用帖仍是工程复用。Lakewatch 自动暂停失败规则按告警运维，不改写回。
+3. 窗口：现金已开于 14:30Z；Market Open 活钟不是收盘。155.07/141.22 现是前收（周五），不是新收。开盘 150.63/145.01 不是收盘。现价 139.55/141.95 不是收盘。query1/query2 仍 200 不是新收。1m n 372 不是新收。盘前/盘后/隔夜 vis 已 False。量仍不是新收。欧盟 AI 法案 50(2) 过渡日为 12/02。
+
+免责声明：公开网页与厂商公告综合，数字未经独立审计；非投资建议。
